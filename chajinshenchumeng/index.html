@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>插进深处猛射_深孔钻削技术_精密深孔加工方案</title>
+<meta name="description" content="插进深处猛射精密深孔加工方案，专注深孔钻削、枪钻镗孔与高压冷却工艺，提供长径比30倍以内的高精度深孔钻削设备与工艺支持，服务模具、液压、医疗器械与汽车零部件制造。">
+<meta name="keywords" content="插进深处猛射,深孔钻削,深孔加工,枪钻技术,高压冷却,精密镗孔">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --c-primary:#0e5a7a;
+  --c-primary-dark:#0a3d54;
+  --c-accent:#d9722b;
+  --c-accent-light:#f4a261;
+  --c-ink:#16232b;
+  --c-ink-soft:#41545f;
+  --c-line:#d7e2e8;
+  --c-bg:#f3f8fa;
+  --c-card:#ffffff;
+  --c-mint:#e3f1f5;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,90,122,.10);
+  --shadow-hover:0 14px 34px rgba(14,90,122,.20);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary);text-decoration:none}
+a:hover,a:focus{color:var(--c-accent);text-decoration:underline}
+ul{list-style:none}
+h1,h2,h3{line-height:1.35;color:var(--c-primary-dark);letter-spacing:.3px}
+h1{font-size:clamp(1.55rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:820px;margin-bottom:2rem}
+.section-head p{color:var(--c-ink-soft);margin-top:.7rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--c-accent);text-transform:uppercase;font-weight:700;
+  background:#fdede0;padding:.2rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-weight:800;font-size:1.02rem;color:var(--c-primary-dark);
+  display:flex;align-items:center;gap:.55rem;flex-shrink:0;
+}
+.logo:hover{text-decoration:none;color:var(--c-primary)}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex-shrink:0;
+  background:linear-gradient(140deg,var(--c-primary),var(--c-accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:1.1rem;flex-wrap:wrap}
+.nav a{
+  font-size:.92rem;color:var(--c-ink-soft);font-weight:600;
+  padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--c-primary);border-bottom-color:var(--c-accent);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--c-mint);border:1px solid var(--c-line);
+  color:var(--c-primary-dark);font-size:1rem;font-weight:700;
+  padding:.45rem .8rem;border-radius:9px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--c-accent-light);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(217,114,43,.16),transparent 45%),
+    linear-gradient(150deg,#0a3d54 0%,#0e5a7a 55%,#137a9e 100%);
+  color:#eaf5f9;padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff}
+.hero h1 span{color:var(--c-accent-light)}
+.hero p.lead{margin-top:1.1rem;color:#cfe6ef;max-width:36rem;font-size:1.02rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.6rem}
+.hero-badges li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  padding:.32rem .78rem;border-radius:999px;font-size:.82rem;color:#e6f3f8;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.9rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.94rem;border:2px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--c-accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c05f1d;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:.7rem;box-shadow:0 20px 44px rgba(0,0,0,.24);
+}
+.hero-figure img{border-radius:9px}
+.hero-figure figcaption{font-size:.8rem;color:#c3dfe9;padding:.6rem .3rem .1rem;text-align:center}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;max-width:640px}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:#fff}
+.hero-stats span{font-size:.8rem;color:#bcd8e3}
+
+/* ---------- cards / grid ---------- */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .24s,box-shadow .24s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--c-ink-soft);font-size:.95rem}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:10px;
+  background:var(--c-mint);color:var(--c-primary);font-weight:800;margin-bottom:.9rem;
+}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--c-primary);
+  background:var(--c-mint);padding:.15rem .6rem;border-radius:6px;margin-bottom:.7rem;
+}
+
+/* ---------- process ---------- */
+.process{background:#fff;border-block:1px solid var(--c-line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;padding:1.4rem 1.2rem;border-radius:var(--radius);
+  background:linear-gradient(180deg,#f7fbfc,#eef6f9);border:1px solid var(--c-line);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:var(--c-accent);opacity:.85;display:block;margin-bottom:.35rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.88rem;color:var(--c-ink-soft)}
+
+/* ---------- filter / news ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--c-accent);color:var(--c-accent)}
+.chip.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff}
+.chip:focus-visible{outline:3px solid var(--c-accent-light);outline-offset:2px}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;max-width:520px}
+.search-box input{
+  flex:1;padding:.62rem 1rem;border-radius:999px;border:1px solid var(--c-line);
+  font-size:.92rem;background:#fff;color:var(--c-ink);
+}
+.search-box input:focus{outline:3px solid rgba(217,114,43,.35);border-color:var(--c-accent)}
+.news-item p{margin-top:.4rem}
+.news-meta{font-size:.8rem;color:#6b8290;margin-top:.7rem}
+.empty-tip{
+  display:none;padding:1.4rem;text-align:center;color:var(--c-ink-soft);
+  background:#fff;border:1px dashed var(--c-line);border-radius:var(--radius);
+}
+
+/* ---------- article-like block ---------- */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.figure-card{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:.65rem;box-shadow:var(--shadow)}
+.figure-card figcaption{font-size:.8rem;color:var(--c-ink-soft);padding:.55rem .35rem 0;text-align:center}
+.prose p{margin-top:.9rem;color:var(--c-ink-soft)}
+.prose ul{margin-top:1rem;display:grid;gap:.55rem}
+.prose ul li{padding-left:1.4rem;position:relative;font-size:.95rem;color:var(--c-ink-soft)}
+.prose ul li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--c-accent)}
+
+/* ---------- FAQ ---------- */
+.faq{background:#fff;border-block:1px solid var(--c-line)}
+.faq-item{border:1px solid var(--c-line);border-radius:11px;margin-bottom:.75rem;background:#fbfdfe;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--c-primary-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f1f8fa}
+.faq-q:focus-visible{outline:3px solid var(--c-accent-light);outline-offset:-3px}
+.faq-q .sign{color:var(--c-accent);font-size:1.25rem;transition:transform .25s;line-height:1}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;font-size:.93rem;color:var(--c-ink-soft)}
+
+/* ---------- engagement ---------- */
+.engage{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.4rem}
+.pill-btn{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.88rem;font-weight:700;color:var(--c-ink-soft);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.45rem;transition:.2s;font-family:inherit;
+}
+.pill-btn:hover{border-color:var(--c-primary);color:var(--c-primary)}
+.pill-btn:focus-visible{outline:3px solid var(--c-accent-light);outline-offset:2px}
+.pill-btn.on{background:var(--c-primary);border-color:var(--c-primary);color:#fff}
+.pill-btn.on.accent{background:var(--c-accent);border-color:var(--c-accent)}
+.comment-list{margin-top:1.2rem;display:grid;gap:.7rem}
+.comment{
+  background:#fff;border:1px solid var(--c-line);border-left:4px solid var(--c-accent);
+  border-radius:10px;padding:.85rem 1rem;font-size:.9rem;color:var(--c-ink-soft);
+}
+.comment b{color:var(--c-primary-dark)}
+
+/* ---------- contact ---------- */
+.contact{
+  background:linear-gradient(140deg,#0a3d54,#137a9e);
+  color:#e7f4f8;border-radius:0;
+}
+.contact h2{color:#fff}
+.contact p{color:#c6e0ea}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+.contact-form{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:var(--radius);padding:1.4rem}
+.contact-form label{display:block;font-size:.85rem;margin-bottom:.3rem;color:#dceef4;font-weight:600}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:.6rem .85rem;border-radius:9px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.94);color:var(--c-ink);font-size:.92rem;font-family:inherit;margin-bottom:.9rem;
+}
+.contact-form input:focus,.contact-form textarea:focus{outline:3px solid var(--c-accent-light);outline-offset:1px}
+.contact-list li{margin-bottom:.8rem;font-size:.94rem;color:#cfe6ef}
+.contact-list b{color:#fff;display:block;font-size:.82rem;letter-spacing:.06em}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0a2a38;color:#a9c6d2;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer a{color:#a9c6d2}
+.site-footer a:hover{color:var(--c-accent-light)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;text-align:center;font-size:.8rem;color:#7fa2b1}
+
+/* ---------- toast / modal / top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--c-primary-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,30,40,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:180;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--c-ink-soft);margin-bottom:1.1rem}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal .btn{font-size:.86rem;padding:.5rem 1.1rem}
+.btn-solid{background:var(--c-primary);color:#fff}
+.btn-solid:hover{background:var(--c-primary-dark);color:#fff;text-decoration:none}
+.btn-line{background:#fff;border-color:var(--c-line);color:var(--c-ink-soft)}
+#toTop{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--c-accent);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(217,114,43,.4);display:none;place-items:center;z-index:120;
+}
+#toTop.show{display:grid}
+#toTop:focus-visible{outline:3px solid var(--c-primary);outline-offset:3px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav ul{gap:.8rem}
+  .nav a{font-size:.86rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:68px;background:#fff;
+    border-bottom:1px solid var(--c-line);box-shadow:0 14px 24px rgba(14,90,122,.12);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;margin:0;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;gap:0;padding:.6rem 5vw 1rem}
+  .nav li{border-bottom:1px solid var(--c-line)}
+  .nav li:last-child{border-bottom:0}
+  .nav a{display:block;padding:.75rem 0;border-bottom:0;font-size:.95rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;max-width:100%;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{max-width:100%}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .btn{padding:.62rem 1.1rem;font-size:.88rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"插进深处猛射",
+  "alternateName":"插进深处猛射精密深孔技术",
+  "url":"https://www.chajinshenchumengshe.example",
+  "description":"专注深孔钻削与精密深孔加工工艺，提供枪钻、BTA深孔钻与高压冷却方案，适用于长径比30倍以内的高精度深孔加工。",
+  "foundingDate":"2012",
+  "areaServed":"CN",
+  "knowsAbout":["深孔钻削","深孔加工","枪钻技术","高压冷却","精密镗孔"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"技术咨询",
+    "telephone":"+86-400-800-2066",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">深</span>
+      <span>插进深处猛射</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">技术概述</a></li>
+        <li><a href="#capability">加工能力</a></li>
+        <li><a href="#process">工艺流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">咨询合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">深孔钻削 · 精密工艺</span>
+        <h1>插进深处猛射：把深孔钻削做到<span>可控、可测、可复制</span></h1>
+        <p class="lead">从枪钻到 BTA 深孔钻，从单件试制到批量稳定，插进深处猛射围绕长径比 30 倍以内的深孔加工，把排屑、冷却、直线度与孔壁质量放进同一套工艺体系中管理，让每一支深孔件都能被数据描述。</p>
+        <ul class="hero-badges">
+          <li>长径比 ≤ 30D</li>
+          <li>孔径 2–120 mm</li>
+          <li>高压内冷 80 bar</li>
+          <li>圆度 ≤ 0.008 mm</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">获取工艺评估</a>
+          <a class="btn btn-ghost" href="#capability">查看加工参数</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 年</b><span>深孔工艺积累</span></div>
+          <div><b>30D</b><span>最大稳定加工长径比</span></div>
+          <div><b>0.4 μm</b><span>可达成孔壁粗糙度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=70" alt="插进深处猛射深孔钻削设备在精密机床上进行深孔加工" loading="lazy" width="900" height="600">
+        <figcaption>深孔钻削现场：高压冷却液沿钻杆内腔直达切削区，边钻边排屑。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 技术概述 -->
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">技术概述</span>
+        <h2>深孔加工难在哪里，插进深处猛射就解决什么</h2>
+        <p>深孔的两个基本难题始终没变：刀具细长、刚性不足，切削区被工件包住、冷却与排屑困难。围绕这两点，插进深处猛射把工艺拆成材料、刀具、冷却、测量四条主线，逐条给出可执行的参数区间，而不是笼统的"建议低速小进给"。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>刀具刚性</h3>
+          <p>枪钻采用单刃外排屑结构，钻杆与导向套共同承担径向力。插进深处猛射在长径比超过 15D 时优先提高导向套配合精度，用支撑换刚性，减少孔轴线偏移。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>排屑控制</h3>
+          <p>切屑一旦在孔内堆积，扭矩会瞬间跳升。深孔钻削强调"分断而不飞散"，通过刃磨断屑槽与切削液流速配合，让切屑呈短卷状连续排出，避免划伤孔壁。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>高压内冷</h3>
+          <p>内冷压力决定了深孔加工的稳定边界。插进深处猛射在钢件上常用 60–80 bar，铝合金可降到 30–40 bar，压力与流量必须同时满足，否则冷却到位而排屑不足。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>孔壁质量</h3>
+          <p>深孔的粗糙度不只看刀尖，还看振动。把主轴跳动、夹持方式与进给速度一并纳入考量，是插进深处猛射把粗糙度稳定压到 Ra 0.4–1.6 μm 的关键。</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>直线度</h3>
+          <p>长径比越大，直线度越依赖前段引导。插进深处猛射推荐先钻引导孔再进入深孔循环，把偏斜控制在 0.1 mm/100 mm 以内，为后续镗削留出余量。</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>过程测量</h3>
+          <p>深孔不能只看出口。用内窥与气动量仪分段抽检，记录每 50 mm 的孔径变化，形成可追溯的工艺档案，这套做法在插进深处猛射的每个批次中固定执行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加工能力 -->
+  <section class="section process" id="capability">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">加工能力</span>
+        <h2>把参数写清楚，深孔钻削才谈得上稳定</h2>
+        <p>下面的参数区间来自插进深处猛射在模具钢、不锈钢、铝合金与液压件上的长期验证，适合作为工艺评审的起点，具体仍以试切确认为准。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>材料与参数对应关系</h3>
+          <p>深孔钻削的难点常常不在孔径，而在材料。45 号钢与 P20 模具钢切削性接近，但热处理状态不同，进给速度可差 20%；304 不锈钢加工硬化明显，必须保持恒定进给，避免在孔内停留摩擦。</p>
+          <ul>
+            <li><strong>碳钢与合金钢：</strong>转速 1200–2600 r/min，进给 0.015–0.04 mm/r，内冷 60–80 bar。</li>
+            <li><strong>不锈钢：</strong>转速下调 30%，进给保持稳定，切削液浓度提高，防止积屑瘤。</li>
+            <li><strong>铝合金：</strong>高转速、大流量，注意排屑速度与孔壁粘附，必要时使用专用涂层。</li>
+            <li><strong>液压阀体：</strong>交叉孔位置先钻后铰，深孔段与交叉孔留 0.2 mm 缓冲余量。</li>
+          </ul>
+          <p>插进深处猛射在工艺评审阶段会先确认三件事：材料批次、热处理状态、后续工序。这三项确定后，深孔加工参数才有意义，否则再漂亮的切削数据也只是实验室结果。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=850&q=70" alt="插进深处猛射技术员检测深孔零件的孔径与直线度" loading="lazy" width="850" height="567">
+          <figcaption>深孔件下线前的分段测量，孔径与直线度同批记录。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工艺流程 -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">工艺流程</span>
+        <h2>从图纸到成品，深孔加工的四段路径</h2>
+        <p>插进深处猛射把深孔钻削拆成四段可控步骤，每一段都有明确的输入输出，便于质量追溯。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>工艺评审</h3>
+          <p>确认材料、长径比、孔径公差与交叉孔位置，判断能否一次钻成，或需先引导后深钻。</p>
+        </div>
+        <div class="step">
+          <h3>刀具准备</h3>
+          <p>按孔径选枪钻或 BTA 钻头，刃磨断屑槽，校准导向套与主轴同轴度，控制在 0.005 mm 内。</p>
+        </div>
+        <div class="step">
+          <h3>深孔钻削</h3>
+          <p>高压内冷全程开启，按分段进给策略推进，途中监控扭矩与切削液回流量，异常即退刀。</p>
+        </div>
+        <div class="step">
+          <h3>检测交付</h3>
+          <p>分段测孔径、抽查直线度与粗糙度，出具工艺记录，随件交付，为后续工序提供依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section process" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业资讯</span>
+        <h2>深孔加工领域近期值得关注的动向</h2>
+        <p>围绕深孔钻削、高压冷却与精密测量的行业动态，按主题筛选查看。</p>
+      </div>
+      <div class="search-box">
+        <input id="newsSearch" type="search" placeholder="搜索资讯关键词，如：枪钻、冷却、测量" aria-label="搜索行业资讯">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="刀具">刀具</button>
+        <button class="chip" data-tag="冷却">冷却</button>
+        <button class="chip" data-tag="测量">测量</button>
+        <button class="chip" data-tag="案例">案例</button>
+      </div>
+      <div class="grid grid-2" id="newsGrid">
+        <article class="card news-item" data-tag="刀具">
+          <span class="tag">刀具</span>
+          <h3>枪钻导向套精度对深孔直线度的影响</h3>
+          <p>实测显示，导向套与钻杆间隙从 0.02 mm 收紧到 0.008 mm 后，20D 深孔的直线度偏差下降约 35%，但排屑阻力略有上升，需要同步提高冷却压力。</p>
+          <p class="news-meta">2026 年 11 月 · 工艺观察</p>
+        </article>
+        <article class="card news-item" data-tag="冷却">
+          <span class="tag">冷却</span>
+          <h3>高压内冷在难加工材料上的边界</h3>
+          <p>压力并非越高越好。插进深处猛射在试切中发现，超过 100 bar 后对不锈钢孔壁质量的改善趋于平缓，而密封件损耗明显加快，经济压力区间仍在 60–80 bar。</p>
+          <p class="news-meta">2026 年 10 月 · 试验记录</p>
+        </article>
+        <article class="card news-item" data-tag="测量">
+          <span class="tag">测量</span>
+          <h3>深孔分段测量的取样密度怎么定</h3>
+          <p>对长径比超过 20D 的零件，按每 50 mm 取一个截面进行气动量测，可提前发现孔径锥度趋势，比出口端单点检测更早暴露问题。</p>
+          <p class="news-meta">2026 年 9 月 · 质量控制</p>
+        </article>
+        <article class="card news-item" data-tag="案例">
+          <span class="tag">案例</span>
+          <h3>液压阀体深孔加工的节拍优化</h3>
+          <p>某批阀体深孔段原需两次装夹，调整引导孔与深孔循环顺序后合并为一次，单件节拍缩短 18%，孔口毛刺同步减少。</p>
+          <p class="news-meta">2026 年 8 月 · 项目复盘</p>
+        </article>
+        <article class="card news-item" data-tag="刀具">
+          <span class="tag">刀具</span>
+          <h3>BTA 深孔钻头的刃磨周期管理</h3>
+          <p>按切削长度而非时间设定刃磨周期更为合理。插进深处猛射建议以 6–8 米切削长度作为检查节点，避免刃口磨损后扭矩突增。</p>
+          <p class="news-meta">2026 年 7 月 · 维护建议</p>
+        </article>
+        <article class="card news-item" data-tag="冷却">
+          <span class="tag">冷却</span>
+          <h3>切削液浓度与深孔孔壁质量的关系</h3>
+          <p>浓度不足会加剧孔壁摩擦痕迹。将乳化液浓度维持在 8%–12% 区间，并配合过滤精度 20 μm，可显著降低深孔内壁的拉伤概率。</p>
+          <p class="news-meta">2026 年 6 月 · 现场数据</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的资讯，试试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 常见问答 + 互动 -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于深孔钻削，工程师最常问的几个问题</h2>
+        <p>点击问题展开答案。若仍有疑问，可在下方留言或直接联系工艺团队。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">长径比超过 30 倍还能做深孔钻削吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>可以评估，但需要调整策略。超过 30D 后刀具刚性下降明显，通常需要采用分步钻削、增加中间退刀排屑，或改用 BTA 系统并配合更高的冷却压力。插进深处猛射会先做试切验证，再决定是否进入批量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">深孔加工后孔壁有螺旋纹怎么处理？<span class="sign">+</span></button>
+        <div class="faq-a"><p>螺旋纹多与进给速度与刃口状态有关。先检查刃磨质量与进给是否均匀，再确认冷却液是否直达切削区。若纹路轻微，可通过后续铰削或珩磨修正；若已影响尺寸，则应回退工艺参数重做。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">高压冷却压力越高越好吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>不是。压力需要与流量、刀具内孔截面匹配。压力过高会加快密封件与管路损耗，且对某些材料孔壁质量提升有限。插进深处猛射一般建议在 60–80 bar 区间内按材料微调。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">小批量深孔件是否值得做专用工装？<span class="sign">+</span></button>
+        <div class="faq-a"><p>取决于重复次数与公差要求。若同一零件预计加工 50 件以上，或孔位公差要求严格，专用导向工装通常能在两三个批次内收回成本，并显著降低废品率。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">深孔钻削与深孔镗削如何选择？<span class="sign">+</span></button>
+        <div class="faq-a"><p>深孔钻削适合一次成形、效率优先的场景；深孔镗削适合对孔径精度与孔壁质量要求更高的场合，常作为钻削后的精加工工序。多数精密件采用"先钻后镗"的组合路径。</p></div>
+      </div>
+
+      <div class="engage">
+        <button class="pill-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="pill-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="pill-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="pill-btn" id="shareBtn">↗ 分享</button>
+        <button class="pill-btn" id="commentBtn" aria-expanded="false">💬 展开评论</button>
+      </div>
+      <div class="comment-list" id="commentList" hidden>
+        <div class="comment"><b>工艺组 · 老周：</b>导向套间隙那组数据很有参考价值，我们线上下次也准备收紧到 0.01 mm 试试。</div>
+        <div class="comment"><b>液压件 · 小林：</b>交叉孔那段建议再补一篇，我们最近正好卡在交叉孔毛刺上。</div>
+        <div class="comment"><b>设备科 · 阿凯：</b>切削液浓度从 6% 提到 10% 之后，孔壁拉伤确实少了，和文中一致。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 咨询 -->
+  <section class="section contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="eyebrow">咨询合作</span>
+        <h2>把你的深孔图纸交给我们评估</h2>
+        <p>提供材料、孔径、长径比与公差要求，插进深处猛射的工艺团队会在两个工作日内给出初步方案与试切建议。</p>
+        <ul class="contact-list" style="margin-top:1.6rem">
+          <li><b>服务范围</b>模具、液压、医疗器械、汽车零部件等精密深孔件</li>
+          <li><b>技术咨询</b>400-800-2066（工作日 9:00–18:00）</li>
+          <li><b>工艺邮箱</b>process@chajinshenchumengshe.example</li>
+          <li><b>试切安排</b>支持来料试切与小批量验证，结果附检测记录</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="cfName">联系人</label>
+        <input id="cfName" name="name" type="text" placeholder="您的称呼" required>
+        <label for="cfContact">联系方式</label>
+        <input id="cfContact" name="contact" type="text" placeholder="手机或邮箱" required>
+        <label for="cfMsg">需求描述</label>
+        <textarea id="cfMsg" name="msg" rows="4" placeholder="材料 / 孔径 / 长径比 / 数量" required></textarea>
+        <button class="btn btn-primary" type="submit">提交需求</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>插进深处猛射</h4>
+        <p>专注深孔钻削与精密深孔加工工艺，覆盖枪钻、BTA 深孔钻、高压冷却与过程测量，为精密制造提供可追溯的深孔解决方案。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">技术概述</a></li>
+          <li><a href="#capability">加工能力</a></li>
+          <li><a href="#process">工艺流程</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#faq">深孔钻削问答</a></li>
+          <li><a href="#capability">枪钻技术参数</a></li>
+          <li><a href="#news">高压冷却实践</a></li>
+          <li><a href="#contact">工艺评估入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 插进深处猛射 · 精密深孔工艺 · 内容用于工艺交流与展示
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容</p>
+    <div class="actions">
+      <button class="btn btn-line" id="modalCancel" type="button">关闭</button>
+      <button class="btn btn-solid" id="modalOk" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 模态框 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var lastFocus = null;
+  function openModal(title, text){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false, likes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likes += liked ? 1 : -1;
+    likeCount.textContent = likes;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.classList.toggle('accent', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.classList.toggle('accent', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fail);
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){ fail(); }
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href })
+        .then(function(){ showToast('分享已发出'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      openModal('分享提示', '可复制页面地址，分享给同事或工艺伙伴，一起讨论深孔钻削参数。');
+    }
+  });
+
+  /* 评论展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentList = document.getElementById('commentList');
+  commentBtn.addEventListener('click', function(){
+    var hidden = commentList.hasAttribute('hidden');
+    if(hidden){
+      commentList.removeAttribute('hidden');
+      commentBtn.textContent = '💬 收起评论';
+      commentBtn.setAttribute('aria-expanded','true');
+      commentBtn.classList.add('on');
+    } else {
+      commentList.setAttribute('hidden','');
+      commentBtn.textContent = '💬 展开评论';
+      commentBtn.setAttribute('aria-expanded','false');
+      commentBtn.classList.remove('on');
+    }
+  });
+
+  /* FAQ 手风琴 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 资讯筛选与搜索 */
+  var newsGrid = document.getElementById('newsGrid');
+  var items = Array.prototype.slice.call(newsGrid.querySelectorAll('.news-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('newsSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tagOk = currentTag === 'all' || item.getAttribute('data-tag') === currentTag;
+      var textOk = q === '' || item.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 咨询表单 */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cfName').value.trim();
+    var contact = document.getElementById('cfContact').value.trim();
+    var msg = document.getElementById('cfMsg').value.trim();
+    if(!name || !contact || !msg){
+      openModal('信息不完整', '请填写联系人、联系方式与需求描述，方便工艺团队评估深孔加工需求。');
+      return;
+    }
+    openModal('已收到需求', '感谢提交。插进深处猛射工艺团队将在两个工作日内与您联系，请保持联系方式畅通。');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
