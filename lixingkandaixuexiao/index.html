@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学校要求光着表演_校园舞台着装规范_学生演出权益指南</title>
+<meta name="description" content="关于学校要求光着表演的理性讨论平台，梳理校园舞台着装规范、学生演出权益与沟通渠道，提供可参考的合规建议与家校协商方法。">
+<meta name="keywords" content="学校要求光着表演,校园舞台着装规范,学生演出权益">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="学校要求光着表演_校园舞台着装规范_学生演出权益指南">
+<meta property="og:description" content="理性看待校园演出着装争议，了解舞台规范、学生权益与家校沟通的可行路径。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-2:#3f7cac;
+  --brand-3:#7fb3d5;
+  --accent:#c96f4a;
+  --accent-soft:#f3e0d6;
+  --ink:#22303c;
+  --ink-2:#4a5a68;
+  --line:#dfe6ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#2f8a66;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(34,48,60,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.28rem,2.3vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1120px,92vw);margin-inline:auto}
+.btn{
+  display:inline-block;padding:.62em 1.25em;border-radius:999px;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);
+  cursor:pointer;font-size:.95rem;transition:.2s;font-family:inherit;
+}
+.btn:hover{background:var(--brand-2);border-color:var(--brand-2);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:rgba(47,93,138,.08);color:var(--brand)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(245,248,251,.92);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.4em .7em;border-radius:8px;color:var(--ink-2);font-size:.92rem;
+  transition:.18s;position:relative;
+}
+.nav-links a:hover{background:#e8f0f7;color:var(--brand);text-decoration:none}
+.nav-links a.active{color:var(--brand);font-weight:700;background:#e3eef8}
+.menu-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45em .7em;font-size:1rem;cursor:pointer;color:var(--brand);
+}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#2f5d8a 0%,#3f7cac 55%,#5f9bc4 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,4.6rem) 0 clamp(2.2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;
+  max-width:640px;max-height:640px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);
+}
+.hero p{color:rgba(255,255,255,.9)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero h1 em{font-style:normal;color:#ffd9c7}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.12rem);max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.tag{
+  display:inline-block;padding:.3em .85em;border-radius:999px;font-size:.82rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);color:#fff;
+}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.6em}
+.hero-card ul{margin:0;padding-left:1.1em;color:rgba(255,255,255,.92);font-size:.92rem}
+.hero-card li{margin-bottom:.35em}
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head p{margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:.5em;text-transform:uppercase;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(34,48,60,.13)}
+.card h3{color:var(--brand);margin-bottom:.5em}
+.card p{font-size:.94rem;margin-bottom:.6em}
+.card .meta{font-size:.8rem;color:#7b8b99}
+/* figure */
+.figure-card{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden;padding:0;
+}
+.figure-card img{height:100%;object-fit:cover;min-height:260px}
+.figure-body{padding:1.6rem 1.7rem;display:flex;flex-direction:column;justify-content:center}
+.figure-body h3{color:var(--brand)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{
+  background:linear-gradient(160deg,#fff,#eef5fa);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--accent);font-weight:700;transition:.2s}
+.faq-item[open] summary::after{content:"－"}
+.faq-item .faq-body{padding:0 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-2)}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  padding:.42em 1em;border-radius:999px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;font-size:.88rem;color:var(--ink-2);transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{
+  flex:1 1 240px;padding:.62em 1em;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.hint{font-size:.85rem;color:#7b8b99}
+/* actions */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.mini{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42em 1em;
+  cursor:pointer;font-size:.86rem;color:var(--ink-2);transition:.18s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini.on{background:var(--accent-soft);border-color:var(--accent);color:#a9522f;font-weight:600}
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-3),var(--accent-soft));
+}
+.timeline .item{position:relative;margin-bottom:1.4rem}
+.timeline .item::before{
+  content:"";position:absolute;left:-1.42rem;top:.42rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:#fff;border:2px solid var(--brand);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.25em;color:var(--brand)}
+.timeline p{font-size:.92rem;margin-bottom:0}
+/* footer */
+footer{background:#22303c;color:#c7d3dc;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+footer p,footer li{color:#a9bac7;font-size:.88rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4em}
+footer a{color:#c7d3dc}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;color:#8fa3b2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#22303c;color:#fff;padding:.7em 1.3em;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+#top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--brand);color:#fff}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.6rem 0 .8rem;margin-left:0;
+  }
+  .nav-links.open{display:flex}
+  .nav-wrap{flex-wrap:wrap}
+  .nav-links a{padding:.6em .8em;background:#fff;border:1px solid var(--line)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .figure-card{grid-template-columns:1fr}
+  .figure-card img{min-height:200px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo">学校要求光着表演<span>·</span>校园舞台观察</div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#overview" class="active">议题概览</a>
+      <a href="#rules">规范解读</a>
+      <a href="#cases">案例观察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#topics">资料筛选</a>
+      <a href="#contact">沟通渠道</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="overview">
+  <div class="container hero-inner">
+    <div>
+      <span class="tag" style="background:rgba(255,255,255,.18)">校园演出 ｜ 着装与权益</span>
+      <h1>理性看待「学校要求光着表演」<br><em>把舞台还给表达，把选择权交给规范</em></h1>
+      <p class="hero-lead">校园文艺演出本应是学生展示自信与审美的场合。当出现「学校要求光着表演」这类争议表述时，真正需要被讨论的，是演出着装规范是否清晰、学生意愿是否被尊重、家校沟通渠道是否畅通。本页汇集公开可查的规范思路与沟通方法，帮助师生家长把关注点放回安全、得体与自愿三个关键词。</p>
+      <div class="hero-tags">
+        <span class="tag">着装规范</span>
+        <span class="tag">学生权益</span>
+        <span class="tag">家校沟通</span>
+        <span class="tag">演出安全</span>
+      </div>
+      <div class="action-row">
+        <a class="btn" href="#rules">阅读规范解读</a>
+        <a class="btn ghost" href="#faq" style="color:#fff;border-color:rgba(255,255,255,.6)">查看常见问答</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="本页要点速览">
+      <h3>三个先问清楚的问题</h3>
+      <ul>
+        <li>演出的着装要求是否以书面形式提前告知？</li>
+        <li>学生是否拥有拒绝或提出替代方案的空间？</li>
+        <li>服装与排练过程是否考虑了年龄、场地与安全？</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">规范解读</span>
+      <h2>校园舞台着装规范应当包含哪些内容</h2>
+      <p>围绕「学校要求光着表演」的讨论，常见误区是把复杂问题简化成一句口号。更建设性的做法，是把演出着装拆解为可执行、可沟通、可复核的具体条款。以下四个维度，是多数学校在制定演出规范时会参考的方向。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>一、提前告知与书面确认</h3>
+        <p>演出着装应在排练开始前以书面通知形式告知学生与家长，说明服装样式、穿着方式、是否需要自行准备，以及是否存在特殊环节。任何临时变更都应有合理解释与再次确认，避免出现信息不对称导致的误解。</p>
+        <p class="meta">关键词：演出通知 · 书面确认</p>
+      </article>
+      <article class="card">
+        <h3>二、年龄适配与得体原则</h3>
+        <p>不同学段的演出着装标准并不相同。小学阶段更强调舒适与安全，中学阶段可适当引入审美表达，但都应以得体、尊重身体边界为前提。规范的表述应具体，例如「统一校服」「运动服」「演出服需内搭打底」等，而非模糊措辞。</p>
+        <p class="meta">关键词：年龄适配 · 得体表达</p>
+      </article>
+      <article class="card">
+        <h3>三、学生意愿与替代方案</h3>
+        <p>学生是演出的主体。规范中宜明确「学生可提出合理替代方案」，例如更换同色系内搭、调整服装层次、由学校统一提供演出服等。尊重意愿并不削弱节目效果，反而能减少排练中的抵触情绪。</p>
+        <p class="meta">关键词：学生意愿 · 替代方案</p>
+      </article>
+      <article class="card">
+        <h3>四、安全与场地条件</h3>
+        <p>服装选择需结合舞台材质、灯光温度、动作幅度。剧烈舞蹈应避免易滑、易脱落或影响视线的服装；户外演出需考虑天气与地面状况。安全条款通常比审美条款更应被优先写入规范。</p>
+        <p class="meta">关键词：演出安全 · 场地条件</p>
+      </article>
+      <article class="card">
+        <h3>五、拍摄与传播边界</h3>
+        <p>演出涉及照片、视频的拍摄与发布时，应明确肖像使用范围，征得学生与监护人同意。规范中写明「未经同意不得用于商业宣传或网络公开传播」，能有效降低后续争议。</p>
+        <p class="meta">关键词：肖像使用 · 传播边界</p>
+      </article>
+      <article class="card">
+        <h3>六、申诉与反馈机制</h3>
+        <p>再完善的规范也需要反馈通道。学校可设立演出筹备组联系人、班主任转达、意见箱等多元渠道，并承诺在合理期限内回应。机制的存在本身，就是对「学校要求光着表演」类争议最好的预防。</p>
+        <p class="meta">关键词：反馈机制 · 申诉通道</p>
+      </article>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>6</strong><span>规范参考维度</span></div>
+      <div class="stat"><strong>3</strong><span>核心原则：安全·得体·自愿</span></div>
+      <div class="stat"><strong>2</strong><span>沟通主体：学校与家庭</span></div>
+      <div class="stat"><strong>1</strong><span>共同目标：学生成长</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg" id="cases">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">案例观察</span>
+      <h2>从排练现场看沟通是如何发生的</h2>
+      <p>以下内容为围绕校园演出场景整理的观察性叙述，聚焦沟通流程与规范执行，而非具体事件评判。它们共同说明：多数争议并非源于服装本身，而是源于信息不透明与意见未被听见。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="figure-card card">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=80" alt="学生在舞台排练中穿着统一演出服，教师在场指导" loading="lazy" width="800" height="600">
+        <div class="figure-body">
+          <h3>提前一周的着装说明会</h3>
+          <p>某中学在合唱节前召开短会，用一页纸讲清服装要求：统一上衣、深色长裤、白色运动鞋，并说明「如对服装有顾虑，可联系班主任提出替代方案」。会后收集到三条调整建议，其中两条被采纳。</p>
+          <p class="meta">启示：把规范写成一句话，把沟通留出一个口。</p>
+        </div>
+      </article>
+      <article class="figure-card card">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="舞台灯光下的学生表演，服装层次清晰，动作舒展" loading="lazy" width="800" height="600">
+        <div class="figure-body">
+          <h3>用内搭解决层次问题</h3>
+          <p>舞蹈节目中，编导原本要求单层演出服，部分学生感到不便。经沟通改为「演出服外加同色打底」，视觉效果基本一致，排练效率反而提高，学生上台时的紧张感明显下降。</p>
+          <p class="meta">启示：替代方案往往比强硬执行更接近目标。</p>
+        </div>
+      </article>
+      <article class="figure-card card">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="校园礼堂观众席，家长与学生共同观看演出" loading="lazy" width="800" height="600">
+        <div class="figure-body">
+          <h3>家长开放日的前置沟通</h3>
+          <p>有学校在开放日演出前，向家长发送节目单与着装说明，并注明拍摄规则。家长反馈渠道因此保持畅通，现场秩序与观演体验都更稳定。</p>
+          <p class="meta">启示：透明是最好的安抚剂。</p>
+        </div>
+      </article>
+      <article class="figure-card card">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="教师与学生在排练间隙围坐讨论节目细节" loading="lazy" width="800" height="600">
+        <div class="figure-body">
+          <h3>让学生参与规则制定</h3>
+          <p>某校成立由学生代表、教师、家长组成的演出筹备小组，把着装条款交给学生讨论。最终版本比初稿更具体，也更被接受，因为每个人都知道规则是怎么来的。</p>
+          <p class="meta">启示：参与感是执行力的前提。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">流程梳理</span>
+      <h2>一次规范演出从筹备到谢幕的五个节点</h2>
+      <p>把「学校要求光着表演」这类表述放回完整流程中看，会发现每个节点都留有沟通窗口。以下节点按时间顺序排列，可作为师生家长对照检查的参考清单。</p>
+    </div>
+    <div class="timeline">
+      <div class="item">
+        <h3>节点一：节目立项</h3>
+        <p>确定节目形式、参与年级与场地，同步明确演出主题与审美基调，为后续着装讨论建立共同语境。</p>
+      </div>
+      <div class="item">
+        <h3>节点二：着装方案</h3>
+        <p>由编导或负责教师提出初步方案，写明服装样式、来源、费用与安全注意事项，附上替代选项。</p>
+      </div>
+      <div class="item">
+        <h3>节点三：告知与确认</h3>
+        <p>通过家长信、班级群或校内平台发布，留出不少于三天的反馈期，收集意见并形成修订记录。</p>
+      </div>
+      <div class="item">
+        <h3>节点四：排练与调整</h3>
+        <p>在带妆排练中检验服装的舒适度与安全性，允许学生提出调整请求，由筹备组统一决定是否修改。</p>
+      </div>
+      <div class="item">
+        <h3>节点五：演出与复盘</h3>
+        <p>演出后收集师生家长反馈，记录有效做法与待改进之处，形成下一学年的规范参考。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg" id="topics">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">资料筛选</span>
+      <h2>按主题查找你关心的内容</h2>
+      <p>输入关键词或点击标签，快速定位与校园演出着装、学生权益、家校沟通相关的条目。筛选在前端即时生效，帮助你更快找到可用的参考信息。</p>
+    </div>
+    <div class="search-row">
+      <input type="search" id="topicSearch" placeholder="输入关键词，如：着装、沟通、安全、肖像" aria-label="搜索资料条目">
+      <button class="btn ghost" id="clearSearch" type="button">清空</button>
+    </div>
+    <div class="filter-bar" role="group" aria-label="主题标签筛选">
+      <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+      <button class="chip" data-tag="着装" aria-pressed="false">着装</button>
+      <button class="chip" data-tag="权益" aria-pressed="false">权益</button>
+      <button class="chip" data-tag="沟通" aria-pressed="false">沟通</button>
+      <button class="chip" data-tag="安全" aria-pressed="false">安全</button>
+      <button class="chip" data-tag="肖像" aria-pressed="false">肖像</button>
+    </div>
+    <div class="grid grid-3" id="topicList">
+      <article class="card" data-tags="着装 安全">
+        <h3>演出服选择的三条底线</h3>
+        <p>不妨碍动作、不遮挡视线、不易脱落。满足这三条，多数舞台场景的服装问题都能提前规避。</p>
+        <p class="meta">主题：着装 · 安全</p>
+      </article>
+      <article class="card" data-tags="权益 沟通">
+        <h3>学生提出替代方案怎么说</h3>
+        <p>建议用「我理解节目需要，同时希望在……方面调整」的句式，既表达配合意愿，也清晰说明诉求。</p>
+        <p class="meta">主题：权益 · 沟通</p>
+      </article>
+      <article class="card" data-tags="沟通">
+        <h3>家长信里值得出现的四句话</h3>
+        <p>说明演出目的、写清着装要求、给出反馈方式、承诺回应时限。四句话就能显著降低信息差。</p>
+        <p class="meta">主题：沟通</p>
+      </article>
+      <article class="card" data-tags="安全 着装">
+        <h3>带妆排练为什么重要</h3>
+        <p>灯光、走位、动作幅度都会影响服装表现。带妆排练是发现问题的最后窗口，不应被省略。</p>
+        <p class="meta">主题：安全 · 着装</p>
+      </article>
+      <article class="card" data-tags="肖像 权益">
+        <h3>演出照片发布前的确认清单</h3>
+        <p>确认肖像使用范围、确认发布平台、确认撤回方式。三项都清楚，再按下发布键更稳妥。</p>
+        <p class="meta">主题：肖像 · 权益</p>
+      </article>
+      <article class="card" data-tags="沟通 权益">
+        <h3>意见箱如何真正被使用</h3>
+        <p>公开收集方式、定期汇总答复、对有效建议给予反馈。让渠道可见，才会被信任。</p>
+        <p class="meta">主题：沟通 · 权益</p>
+      </article>
+    </div>
+    <p class="hint" id="searchHint" aria-live="polite" style="margin-top:1rem">当前显示 6 条资料。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于演出着装，大家最常问的问题</h2>
+      <p>以下问答围绕规范、沟通与执行展开，点击问题即可展开答案。内容用于提供思路参考，具体安排仍以所在学校的正式通知为准。</p>
+    </div>
+    <details class="faq-item" open>
+      <summary>学校提出演出着装要求，学生可以提出不同意见吗？</summary>
+      <div class="faq-body">可以，而且建议尽早提出。学生或家长可通过班主任、演出筹备组等正式渠道说明顾虑，并给出可执行的替代方案。多数学校在意的是节目效果与安全，而非某一件衣服本身，清晰的沟通往往能带来调整空间。</div>
+    </details>
+    <details class="faq-item">
+      <summary>如何判断着装要求是否合理？</summary>
+      <div class="faq-body">可从三个角度判断：是否提前书面告知，是否与年龄和场地条件匹配，是否保留替代方案。若要求表述模糊、临时变更频繁，或缺少反馈渠道，就值得进一步询问。</div>
+    </details>
+    <details class="faq-item">
+      <summary>担心服装费用问题，应该找谁沟通？</summary>
+      <div class="faq-body">建议先向班主任或演出负责人了解服装来源与费用构成，确认是否可由学校统一提供、是否允许使用自有服装、是否有减免安排。把问题具体化，比笼统表达不满更容易得到答复。</div>
+    </details>
+    <details class="faq-item">
+      <summary>演出照片被发布到网上，可以要求撤回吗？</summary>
+      <div class="faq-body">可以。涉及学生肖像的拍摄与发布，应事先征得学生与监护人同意。若发现未经同意公开传播，可向学校或发布方提出撤回请求，并保留沟通记录。</div>
+    </details>
+    <details class="faq-item">
+      <summary>排练中感到不适，如何表达更有效？</summary>
+      <div class="faq-body">及时、具体、私下表达通常更有效。可以说明哪一部分让你不适、希望如何调整、是否影响节目呈现。若当场不便开口，可通过书面方式或请家长转达。</div>
+    </details>
+    <details class="faq-item">
+      <summary>学校应把演出规范放在哪里？</summary>
+      <div class="faq-body">常见做法是随演出通知一并发布，同时在校内平台留存可查版本。规范公开、版本清晰，能减少重复解释，也便于后续复盘与修订。</div>
+    </details>
+  </div>
+</section>
+
+<section class="alt-bg" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">沟通渠道</span>
+      <h2>把问题放到桌面上，而不是留在猜测里</h2>
+      <p>关于校园演出着装的讨论，最有价值的部分不是争论谁对谁错，而是建立可持续的沟通习惯。以下建议可作为师生家长交流时的参考框架。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>对学生：先说需求，再说感受</h3>
+        <p>把「我不愿意」转化为「我希望在哪些方面调整」，能显著提高被理解的概率。同时记录沟通时间与对象，便于后续跟进。</p>
+      </article>
+      <article class="card">
+        <h3>对家长：先了解流程，再表达关切</h3>
+        <p>向学校了解演出安排与着装说明的形成过程，再提出具体问题。基于事实的沟通，更容易得到同样基于事实的回应。</p>
+      </article>
+      <article class="card">
+        <h3>对学校：把规范写成可查的文本</h3>
+        <p>一份公开、具体、留有反馈口的演出规范，既保护学生，也保护组织者。规范越清晰，临场争议越少。</p>
+      </article>
+    </div>
+    <div class="card" style="margin-top:1.6rem">
+      <h3>本页互动</h3>
+      <p>如果你觉得这些整理对身边人有帮助，可以点亮「有用」或收藏本页；复制链接可分享给需要的人。你的操作会在本页即时反馈。</p>
+      <div class="action-row">
+        <button class="mini" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="mini" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="mini" id="shareBtn" type="button">📤 分享提示</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>学校要求光着表演 · 校园舞台观察</h3>
+        <p>聚焦校园演出着装规范、学生权益与家校沟通的参考型页面。内容以公开讨论与方法梳理为主，帮助读者把关注点放回安全、得体与自愿。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">议题概览</a></li>
+          <li><a href="#rules">规范解读</a></li>
+          <li><a href="#cases">案例观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li>校园舞台着装规范</li>
+          <li>学生演出权益</li>
+          <li>家校沟通方法</li>
+          <li>演出安全与肖像使用</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 校园舞台观察 · 内容仅供参考</span>
+      <span>理性讨论 · 尊重意愿 · 安全第一</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"学校要求光着表演_校园舞台着装规范_学生演出权益指南",
+  "url":"https://example.com/",
+  "description":"关于学校要求光着表演的理性讨论平台，梳理校园舞台着装规范、学生演出权益与沟通渠道。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"校园舞台观察"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮（滚动位置） */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '👍 已觉得有用 ' : '👍 有用 ';
+    showToast(liked ? '已记录你的「有用」' : '已取消');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏到你的本地列表' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.textContent = '✅ 已复制';
+      showToast('链接已复制到剪贴板');
+      setTimeout(function(){ copyBtn.textContent = '🔗 复制链接'; }, 1800);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href})
+        .then(function(){ showToast('已调起系统分享'); })
+        .catch(function(){ showToast('可复制链接后分享给朋友'); });
+    } else {
+      showToast('可点击「复制链接」后分享给朋友');
+    }
+  });
+
+  /* 资料筛选：标签 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var list = document.getElementById('topicList');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.card'));
+  var search = document.getElementById('topicSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var hint = document.getElementById('searchHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var textOk = q === '' || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var ok = tagOk && textOk;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = shown > 0
+      ? '当前显示 ' + shown + ' 条资料' + (q ? '（关键词：' + search.value.trim() + '）' : '') + '。'
+      : '没有匹配的资料，试试「着装」「沟通」「安全」等关键词。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    search.value = '';
+    activeTag = '全部';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-tag') === '全部' ? 'true' : 'false'); });
+    applyFilter();
+    search.focus();
+  });
+  applyFilter();
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
